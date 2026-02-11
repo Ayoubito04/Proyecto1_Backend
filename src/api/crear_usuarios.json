@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Andrés",
+    "apellido": "Rodríguez",
+    "email": "andres@test.com",
+    "password": "claveSegura123"
+  },
+  {
+    "nombre": "Maria",
+    "apellido": "López",
+    "email": "maria@test.com",
+    "password": "otraClave456"
+  }
+]
